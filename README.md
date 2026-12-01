@@ -16,7 +16,7 @@ Chinese notes on AI Agent engineering: agent architecture, tool calling, agent m
 | 评测 | 评测设计、回归测试、可靠性，Harness Engineering |
 | Agent 安全 | 提示词注入、权限边界、谁的话算命令 |
 
-最新文章：[写给二十来岁的自己：当“聪明”不再稀缺，我们该怎么不被大浪卷走？](https://wanghao-sunsky.github.io/posts/when-intelligence-is-no-longer-scarce/)。
+最新文章：[什么是多 Agent 编排器：从单用 Codex 到 T3 Code 的迁移复盘](https://wanghao-sunsky.github.io/posts/multi-agent-orchestrator-t3code/)。
 
 文章列表见[网站首页](https://wanghao-sunsky.github.io/)。发现事实错误欢迎提 Issue，更正会写在文章末尾。
 

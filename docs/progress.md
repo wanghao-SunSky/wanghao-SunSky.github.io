@@ -497,3 +497,9 @@ A[发布准备 已完成] --> B[部署 正在做] --> C[线上核对 未开始]
 ## 2026-11-26 — 发布观点文章《写给二十来岁的自己：当“聪明”不再稀缺，我们该怎么不被大浪卷走？》
 
 围绕 AI 在数学推理与工程编码上的进展，借 P vs NP 的求解与验证视角拆解未来十年的通胀清单、稀缺清单与年轻人四条行动建议，新增 `content/posts/when-intelligence-is-no-longer-scarce/index.md`（路由 `/posts/when-intelligence-is-no-longer-scarce/`），补齐 OG 分享图与 README 入口，完成内容检查、字库子集化与 Astro 构建后发布上线。
+
+
+
+## 2026-12-02 — 发布文章《什么是多 Agent 编排器：从单用 Codex 到 T3 Code 的迁移复盘》
+
+结合 `@ErwinWu000` 的多 Agent 编排器架构拆解与本机 Codex / T3 Code 会话日志实测，理清 Agent Harness 与 Orchestrator 的分工边界及执行算力充裕后的沟通成本瓶颈，新增 `content/posts/multi-agent-orchestrator-t3code/index.md`（路由 `/posts/multi-agent-orchestrator-t3code/`），补齐 OG 分享图与 README 入口，完成内容检查、字库子集化与 Astro 构建后发布上线。
