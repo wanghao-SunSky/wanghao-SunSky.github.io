@@ -503,3 +503,9 @@ A[发布准备 已完成] --> B[部署 正在做] --> C[线上核对 未开始]
 ## 2026-12-02 — 发布文章《什么是多 Agent 编排器：从单用 Codex 到 T3 Code 的迁移复盘》
 
 结合 `@ErwinWu000` 的多 Agent 编排器架构拆解与本机 Codex / T3 Code 会话日志实测，理清 Agent Harness 与 Orchestrator 的分工边界及执行算力充裕后的沟通成本瓶颈，新增 `content/posts/multi-agent-orchestrator-t3code/index.md`（路由 `/posts/multi-agent-orchestrator-t3code/`），补齐 OG 分享图与 README 入口，完成内容检查、字库子集化与 Astro 构建后发布上线。
+
+
+
+## 2026-12-20 — 发布文章《Agent 时代测试最佳实践与工程规范》
+
+整理面向 Coding Agent 规模化开发的五层软件测试与质量保障规范（规约与独立验收、Agent 验证底座、强度检验与回归捕获、审查合并与上线保障、内置 AI 能力评测），新增 `content/posts/agent-era-testing/index.md`（路由 `/posts/agent-era-testing/`），补齐暖纸衬线 OG 分享图与 README 入口，完成内容检查、字库子集化与 Astro 构建后发布上线。
