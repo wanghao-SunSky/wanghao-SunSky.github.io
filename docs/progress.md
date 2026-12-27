@@ -505,6 +505,10 @@ A[发布准备 已完成] --> B[部署 正在做] --> C[线上核对 未开始]
 结合 `@ErwinWu000` 的多 Agent 编排器架构拆解与本机 Codex / T3 Code 会话日志实测，理清 Agent Harness 与 Orchestrator 的分工边界及执行算力充裕后的沟通成本瓶颈，新增 `content/posts/multi-agent-orchestrator-t3code/index.md`（路由 `/posts/multi-agent-orchestrator-t3code/`），补齐 OG 分享图与 README 入口，完成内容检查、字库子集化与 Astro 构建后发布上线。
 
 
+## 2026-12-16 — 发布文章《AI 时代，注意力是你的一切：当代码趋近免费，我们该如何做取舍》
+
+围绕“AI 时代注意力是唯一稀缺资源”主线完成脱敏观点长文，拆解 AI 仍按传统人天工期否决项目的三重惯性、持续注意力税与假自动化两种黑洞、2×2 注意力决策矩阵及可复用的全局 Agent 规则片段，新增 `content/posts/ai-era-attention-is-everything/index.md`（路由 `/posts/ai-era-attention-is-everything/`），补齐 OG 分享图与内容校验并合入 `main`。
+
 
 ## 2026-12-20 — 发布文章《Agent 时代测试最佳实践与工程规范》
 

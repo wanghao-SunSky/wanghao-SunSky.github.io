@@ -2,7 +2,7 @@
 
 中文 AI Agent 工程博客。3 年后端转 Agent 工程，重度 AI-Native 实践者——不写空泛概念，专注源码拆解、工具与状态边界、多模型协作与一线实战复盘。
 
-在线阅读：**[wanghao-sunsky.github.io](https://wanghao-sunsky.github.io/)** · [RSS](https://wanghao-sunsky.github.io/rss.xml) · 作者 [SunSky](https://github.com/wanghao-SunSky)（[X @sunsky1125](https://x.com/sunsky1125)）
+在线阅读：**[wanghao.dev](https://wanghao.dev/)** · [RSS](https://wanghao.dev/rss.xml) · 作者 [SunSky](https://github.com/wanghao-SunSky)（[X @sunsky1125](https://x.com/sunsky1125)）
 
 Chinese notes on AI Agent engineering: agent architecture, tool calling, agent memory, evaluation and security. Source-code walkthroughs of coding agents, experiments and project notes, starting with DeepSeek SuperAgent.
 
@@ -16,9 +16,9 @@ Chinese notes on AI Agent engineering: agent architecture, tool calling, agent m
 | 评测 | 评测设计、回归测试、可靠性，Harness Engineering |
 | Agent 安全 | 提示词注入、权限边界、谁的话算命令 |
 
-最新文章：[Agent 时代测试最佳实践与工程规范](https://wanghao-sunsky.github.io/posts/agent-era-testing/)。
+最新文章：[Agent 时代测试最佳实践与工程规范](https://wanghao.dev/posts/agent-era-testing/)。
 
-文章列表见[网站首页](https://wanghao-sunsky.github.io/)。发现事实错误欢迎提 Issue，更正会写在文章末尾。
+文章列表见[网站首页](https://wanghao.dev/)。发现事实错误欢迎提 Issue，更正会写在文章末尾。
 
 ## 仓库结构
 

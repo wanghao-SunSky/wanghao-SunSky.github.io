@@ -2,7 +2,7 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 
 export default defineConfig({
-  site: 'https://wanghao-sunsky.github.io',
+  site: process.env.SITE_URL || 'https://wanghao.dev',
   trailingSlash: 'always',
   integrations: [sitemap()],
   markdown: {

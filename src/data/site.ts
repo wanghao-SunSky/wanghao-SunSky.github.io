@@ -1,5 +1,5 @@
 export const SITE = {
-  url: 'https://wanghao-sunsky.github.io',
+  url: 'https://wanghao.dev',
   title: 'SunSky 的 AI Agent 工程笔记',
   shortTitle: 'SunSky',
   description:
